@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "serial": 27,
+  "serial": 28,
   "products": {
     "m365-fetcher": {
       "channels": {
@@ -123,10 +123,19 @@
               "sha256": "cf6801e49ad829e94cfc0b15bb7fab0b2a94cb3356a3a4bd78faf68bbae42b30"
             }
           }
+        },
+        "2.3.1": {
+          "files": {
+            "amd64": {
+              "path": "v2.3.1/m365-box-updater_2.3.1_amd64.deb",
+              "size": 2469276,
+              "sha256": "2cae3ade267b4673579923ad74d5e80fc77311495d8661a27a533903db086299"
+            }
+          }
         }
       }
     }
   },
-  "issued": "2026-12-30T17:20:48Z",
-  "expires": "2027-06-28T17:20:48Z"
+  "issued": "2026-12-30T17:20:59Z",
+  "expires": "2027-06-28T17:20:59Z"
 }
