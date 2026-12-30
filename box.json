@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "serial": 18,
+  "serial": 19,
   "products": {
     "m365-fetcher": {
       "channels": {
@@ -64,6 +64,15 @@
               "sha256": "f51fcd37d93286c784e96f262a0cea2ea2eeb56cb4956d3ce1abb4aa5f512b01"
             }
           }
+        },
+        "2.3.0": {
+          "files": {
+            "amd64": {
+              "path": "v2.3.0/m365-fetcher_2.3.0_amd64.deb",
+              "size": 3382864,
+              "sha256": "2a41c714ffa23253d43a19a50486a4855b8a482b1d966598513cb1b6b42585d7"
+            }
+          }
         }
       }
     },
@@ -106,6 +115,6 @@
       }
     }
   },
-  "issued": "2026-10-14T19:28:40Z",
-  "expires": "2027-04-12T19:28:40Z"
+  "issued": "2026-12-30T15:12:33Z",
+  "expires": "2027-06-28T15:12:33Z"
 }
