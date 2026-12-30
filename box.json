@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "serial": 21,
+  "serial": 22,
   "products": {
     "m365-fetcher": {
       "channels": {
-        "stable": "2.2.0"
+        "stable": "2.3.0"
       },
       "tenants": {
         "1ad0976da4bbb716": "2.2.0",
@@ -124,6 +124,6 @@
       }
     }
   },
-  "issued": "2026-12-30T15:19:34Z",
-  "expires": "2027-06-28T15:19:34Z"
+  "issued": "2026-12-30T15:19:50Z",
+  "expires": "2027-06-28T15:19:50Z"
 }
