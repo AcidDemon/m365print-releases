@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "serial": 20,
+  "serial": 21,
   "products": {
     "m365-fetcher": {
       "channels": {
@@ -78,7 +78,7 @@
     },
     "m365-box-updater": {
       "channels": {
-        "stable": "2.2.0"
+        "stable": "2.3.0"
       },
       "tenants": {
         "1ad0976da4bbb716": "2.2.0",
@@ -124,6 +124,6 @@
       }
     }
   },
-  "issued": "2026-12-30T15:12:43Z",
-  "expires": "2027-06-28T15:12:43Z"
+  "issued": "2026-12-30T15:19:34Z",
+  "expires": "2027-06-28T15:19:34Z"
 }
