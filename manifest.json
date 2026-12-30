@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "serial": 36,
+  "serial": 37,
   "channels": {
     "v1": "1.0.1",
     "stable": "1.0.1",
@@ -283,8 +283,35 @@
           "sha256": "764068875711bffae64c45eef9a81abf8da296cc00712c2d301d5b4b79d1ba22"
         }
       }
+    },
+    "2.3.0": {
+      "minWinBuild": 26100,
+      "files": {
+        "agent.exe": {
+          "path": "v2.3.0/m365-agent_2.3.0_amd64.exe",
+          "size": 15768544,
+          "sha256": "87d37417a3d8312f300fffe4fec2f50fd2a7756d3477580ad558014343de0d32"
+        },
+        "CloudPrinter.msix": {
+          "path": "v2.3.0/m365-cloudprinter_2.3.0_amd64.msix",
+          "size": 46468501,
+          "sha256": "772caf133473d6ca1c7033c29ddd3d40d2c296b476d3b917ea5ca59d25587c64"
+        }
+      },
+      "arm64": {
+        "agent.exe": {
+          "path": "v2.3.0/m365-agent_2.3.0_arm64.exe",
+          "size": 14512608,
+          "sha256": "91afc11900c3f86a5c33376f4661e921e0b68e5a99f3ca268300c78aa07f2a1b"
+        },
+        "CloudPrinter.msix": {
+          "path": "v2.3.0/m365-cloudprinter_2.3.0_arm64.msix",
+          "size": 45015532,
+          "sha256": "0034a9ebcc5b9e4d88cc78f7b22f40f93417c7f9b80aacf13173693f644b8b36"
+        }
+      }
     }
   },
-  "issued": "2026-10-14T19:29:30Z",
-  "expires": "2027-04-12T19:29:30Z"
+  "issued": "2026-12-30T15:12:20Z",
+  "expires": "2027-06-28T15:12:20Z"
 }
